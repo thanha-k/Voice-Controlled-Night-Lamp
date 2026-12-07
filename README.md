@@ -2,6 +2,8 @@
 
  ## Project Overview
 This is a DIY voice-controlled RGB night lamp built using Raspberry Pi 5 and Python. It uses speech recognition to understand voice commands and control the lamp's colours.
+## Project photo
+![Voice-Controlled RGB Night Lamp](rgb-led-lamp.jpeg)
 
 ## Features
 - Turn the lamp ON using voice commands.
